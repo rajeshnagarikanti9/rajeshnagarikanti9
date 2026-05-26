@@ -94,31 +94,7 @@ Focus Areas:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajeshnagarikanti9&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajeshnagarikanti9&layout=compact&theme=tokyonight&hide_border=true"/>
-
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=rajeshnagarikanti9&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-[![Rajesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rajeshnagarikanti9\&theme=tokyo-night)](https://github.com/rajeshnagarikanti9)
-
-</div>
-
----
-
-# 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=rajeshnagarikanti9&theme=tokyonight&row=1&column=7&margin-w=10&margin-h=15" />
 
 </div>
 
